@@ -3,8 +3,8 @@
 ![CI](https://github.com/ridham5/Rideshare-Carpool-Management-System/actions/workflows/ci.yml/badge.svg)
 
 A full-stack web app where drivers post rides and riders search, request and book seats.
-Built by a 3-person Agile team over four two-week Scrum sprints for CPS714 (Software Project
-Management) at Toronto Metropolitan University, Fall 2026.
+Built by a 3-person Agile team over four two-week Scrum sprints at Toronto Metropolitan
+University, Fall 2026.
 
 **My role: Project Manager and backend developer** (booking and notification APIs, auth
 middleware, seat-count logic, MongoDB setup, integration testing).
